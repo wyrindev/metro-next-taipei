@@ -41,7 +41,7 @@
 
 ## 翻譯 / 在地化
 
-您可以透過 [Weblate](https://weblate.wyrin.dev/projects/metro-next-taipei) 協助我們將 MetroNext Taipei 翻譯成更多語言。
+~~您可以透過 [Weblate](https://weblate.wyrin.dev/projects/metro-next-taipei) 協助我們將 MetroNext Taipei 翻譯成更多語言。~~
 
 ## 開始使用
 
