@@ -41,7 +41,7 @@ You can download the latest Android APK from the [releases page](https://github.
 
 ## Translation
 
-You can help translate MetroNext Taipei into your language via [Weblate](https://weblate.wyrin.dev/projects/metro-next-taipei).
+~~You can help translate MetroNext Taipei into your language via [Weblate](https://weblate.wyrin.dev/projects/metro-next-taipei).~~
 
 ## Getting Started
 
